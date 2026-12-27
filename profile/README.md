@@ -1,14 +1,14 @@
 # MirrorStack
 
-**The agentic CMS** — an AI-native content platform where modules are discovered and operated by agents.
+**Say what your customers need. Mira builds the app.**
 
-Tell the agent what a client needs and it composes the app from shared modules. Ship every client a custom app and maintain just one backend.
+From day one, you have a system you never have to maintain. You run your business in Mira, and your customers use the same app.
 
 ## Products
 
 MirrorStack is in **early access** and invite-only for now: we're still in early-stage testing and not open to the public yet. For an invite, email [support@mirrorstack.ai](mailto:support@mirrorstack.ai?subject=MirrorStack%20early%20access).
 
-- **[apps](https://apps.mirrorstack.ai)** — compose client apps from shared modules, run by agents
+- **[apps](https://apps.mirrorstack.ai)** — build and run your apps
 - **[account](https://account.mirrorstack.ai)** — your MirrorStack account: passkeys, OAuth, sessions and permissions
 
 On the roadmap: CRM, finance, project board and analytics.
